@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="588" viewBox="0 0 840 588" role="img" aria-labelledby="title">
-<title id="title">Federico Rodriguez: 5,085 contributions, 43 week streak</title>
+<title id="title">Federico Rodriguez: 5,087 contributions, 43 week streak</title>
 <style>
   text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #1f2328; }
   .muted { fill: #59636e; }
@@ -17,10 +17,10 @@
 <text x="24" y="42" style="font-size:20px;font-weight:600">Federico Rodriguez</text>
 <text x="24" y="64" class="s muted">@asteriscos · @wazuh · Barcelona</text>
 <text x="816" y="42" class="s muted" text-anchor="end">On GitHub since Oct 2014 · 12 years</text>
-<text x="816" y="64" class="xs" style="fill:#818b98" text-anchor="end">Updated Dec 10, 2026</text>
+<text x="816" y="64" class="xs" style="fill:#818b98" text-anchor="end">Updated Dec 11, 2026</text>
 <path d="M0 88H840" stroke="#d1d9e0"/>
 <g class="in" style="animation-delay:0ms">
-<text x="24" y="130" class="num">5,085</text>
+<text x="24" y="130" class="num">5,087</text>
 <text x="24" y="152" class="s muted">Contributions</text>
 </g>
 <g class="in" style="animation-delay:60ms">
@@ -29,17 +29,17 @@
 </g>
 <path d="M168 88V176" stroke="#d1d9e0"/>
 <g class="in" style="animation-delay:120ms">
-<text x="360" y="130" class="num">687</text>
+<text x="360" y="130" class="num">690</text>
 <text x="360" y="152" class="s muted">Pull requests merged</text>
 </g>
 <path d="M336 88V176" stroke="#d1d9e0"/>
 <g class="in" style="animation-delay:180ms">
-<text x="528" y="130" class="num">1,458</text>
+<text x="528" y="130" class="num">1,465</text>
 <text x="528" y="152" class="s muted">Code reviews</text>
 </g>
 <path d="M504 88V176" stroke="#d1d9e0"/>
 <g class="in" style="animation-delay:240ms">
-<text x="696" y="130" class="num">998</text>
+<text x="696" y="130" class="num">1,000</text>
 <text x="696" y="152" class="s muted">Issues opened</text>
 </g>
 <path d="M672 88V176" stroke="#d1d9e0"/>
@@ -96,19 +96,19 @@
 <path class="in" style="animation-delay:776ms" d="M114.11 241.16A66 66 0 0 1 119.78 238.61" stroke="#40c463" stroke-width="12" fill="none"/>
 <path class="in" style="animation-delay:788ms" d="M121.42 237.98A66 66 0 0 1 127.35 236.13" stroke="#216e39" stroke-width="12" fill="none"/>
 <path class="in" style="animation-delay:800ms" d="M129.06 235.71A66 66 0 0 1 135.17 234.59" stroke="#30a14e" stroke-width="12" fill="none"/>
-<path class="in" style="animation-delay:812ms" d="M136.92 234.38A66 66 0 0 1 143.12 234.01" stroke="#9be9a8" stroke-width="12" fill="none"/>
+<path class="in" style="animation-delay:812ms" d="M136.92 234.38A66 66 0 0 1 143.12 234.01" stroke="#40c463" stroke-width="12" fill="none"/>
 <text x="144" y="306" text-anchor="middle" style="font-size:36px;font-weight:600">43</text>
 <text x="144" y="328" text-anchor="middle" class="s muted">weeks in a row</text>
-<text x="144" y="404" text-anchor="middle" class="s muted">Feb 15 – Dec 10, 2026</text>
+<text x="144" y="404" text-anchor="middle" class="s muted">Feb 15 – Dec 11, 2026</text>
 <text x="144" y="424" text-anchor="middle" class="s muted">Longest streak <tspan style="fill:#1f2328;font-weight:600">43 weeks</tspan></text>
 <path d="M288 176V444" stroke="#d1d9e0"/>
 <text x="312" y="206" class="h">Last 12 months <tspan class="s muted" style="font-weight:400">· Jan – Dec 2026</tspan></text>
 <rect x="312" y="222" width="10" height="10" rx="2" fill="#0969da"/>
 <text x="328" y="231" class="s">Pull requests <tspan class="muted">190</tspan></text>
 <rect x="480" y="222" width="10" height="10" rx="2" fill="#e16f24"/>
-<text x="496" y="231" class="s">Code reviews <tspan class="muted">613</tspan></text>
+<text x="496" y="231" class="s">Code reviews <tspan class="muted">620</tspan></text>
 <rect x="648" y="222" width="10" height="10" rx="2" fill="#bf3989"/>
-<text x="664" y="231" class="s">Issues opened <tspan class="muted">429</tspan></text>
+<text x="664" y="231" class="s">Issues opened <tspan class="muted">431</tspan></text>
 <path d="M312 404.5H816" stroke="#d1d9e0"/>
 <g class="grow" style="animation-delay:300ms">
 <clipPath id="col0"><rect x="320.0" y="362.4" width="26.0" height="45.7" rx="4"/></clipPath>
@@ -209,12 +209,13 @@
 <text class="in xs muted" style="animation-delay:1100ms" x="753.0" y="268.8" text-anchor="middle">152</text>
 <text x="753.0" y="424" class="xs muted" text-anchor="middle">Nov</text>
 <g class="grow" style="animation-delay:740ms">
-<clipPath id="col11"><rect x="782.0" y="354.7" width="26.0" height="53.3" rx="4"/></clipPath>
+<clipPath id="col11"><rect x="782.0" y="347.1" width="26.0" height="61.0" rx="4"/></clipPath>
 <g clip-path="url(#col11)">
 <rect x="782.0" y="392.1" width="26.0" height="11.9" fill="#0969da"/>
-<rect x="782.0" y="356.4" width="26.0" height="33.7" fill="#e16f24"/>
+<rect x="782.0" y="350.5" width="26.0" height="39.7" fill="#e16f24"/>
+<rect x="782.0" y="347.1" width="26.0" height="1.4" fill="#bf3989"/>
 </g></g>
-<text class="in xs muted" style="animation-delay:1140ms" x="795.0" y="348.7" text-anchor="middle">58</text>
+<text class="in xs muted" style="animation-delay:1140ms" x="795.0" y="341.1" text-anchor="middle">67</text>
 <text x="795.0" y="424" class="xs muted" text-anchor="middle">Dec</text>
 <path d="M0 444H840" stroke="#d1d9e0"/>
 <text x="24" y="474" class="h">Languages</text>
@@ -222,20 +223,20 @@
 <clipPath id="lang"><rect x="24" y="488" width="372" height="8" rx="4"/></clipPath>
 <g clip-path="url(#lang)"><rect x="24" y="488" width="372" height="8" fill="#eff2f5"/>
 <rect x="24.0" y="488" width="322.8" height="8" fill="#3178c6"/>
-<rect x="347.8" y="488" width="32.0" height="8" fill="#f1e05a"/>
+<rect x="347.8" y="488" width="31.9" height="8" fill="#f1e05a"/>
 <rect x="380.7" y="488" width="6.0" height="8" fill="#e34c26"/>
-<rect x="387.7" y="488" width="4.4" height="8" fill="#f34b7d"/>
+<rect x="387.6" y="488" width="4.4" height="8" fill="#f34b7d"/>
 <rect x="393.1" y="488" width="0.4" height="8" fill="#89e051"/>
 <rect x="394.5" y="488" width="0.5" height="8" fill="#818b98"/>
 </g>
 <circle cx="28" cy="518" r="4" fill="#3178c6"/>
 <text x="38" y="522" class="s">TypeScript <tspan class="muted">87.0%</tspan></text>
 <circle cx="214" cy="518" r="4" fill="#f1e05a"/>
-<text x="224" y="522" class="s">JavaScript <tspan class="muted">8.9%</tspan></text>
+<text x="224" y="522" class="s">JavaScript <tspan class="muted">8.8%</tspan></text>
 <circle cx="28" cy="538" r="4" fill="#e34c26"/>
 <text x="38" y="542" class="s">HTML <tspan class="muted">1.9%</tspan></text>
 <circle cx="214" cy="538" r="4" fill="#f34b7d"/>
-<text x="224" y="542" class="s">C++ <tspan class="muted">1.4%</tspan></text>
+<text x="224" y="542" class="s">C++ <tspan class="muted">1.5%</tspan></text>
 <circle cx="28" cy="558" r="4" fill="#89e051"/>
 <text x="38" y="562" class="s">Shell <tspan class="muted">0.4%</tspan></text>
 <circle cx="214" cy="558" r="4" fill="#818b98"/>
@@ -246,12 +247,12 @@
 <g class="in" style="animation-delay:600ms">
 <circle cx="448" cy="500" r="4" fill="#3178c6"/>
 <text x="458" y="504" class="s">wazuh/wazuh-dashboard-plugins</text>
-<text x="816" y="504" class="s muted" text-anchor="end">2,716</text>
+<text x="816" y="504" class="s muted" text-anchor="end">2,721</text>
 </g>
 <g class="in" style="animation-delay:660ms">
 <circle cx="448" cy="522" r="4" fill="#3178c6"/>
 <text x="458" y="526" class="s">wazuh/wazuh-dashboard</text>
-<text x="816" y="526" class="s muted" text-anchor="end">431</text>
+<text x="816" y="526" class="s muted" text-anchor="end">434</text>
 </g>
 <g class="in" style="animation-delay:720ms">
 <circle cx="448" cy="544" r="4" fill="#3178c6"/>

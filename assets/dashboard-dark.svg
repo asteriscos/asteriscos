@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="588" viewBox="0 0 840 588" role="img" aria-labelledby="title">
-<title id="title">Federico Rodriguez: 5,175 contributions, 45 week streak</title>
+<title id="title">Federico Rodriguez: 5,176 contributions, 45 week streak</title>
 <style>
   text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc; }
   .muted { fill: #9198a1; }
@@ -17,10 +17,10 @@
 <text x="24" y="42" style="font-size:20px;font-weight:600">Federico Rodriguez</text>
 <text x="24" y="64" class="s muted">@asteriscos · @wazuh · Barcelona</text>
 <text x="816" y="42" class="s muted" text-anchor="end">On GitHub since Oct 2014 · 12 years</text>
-<text x="816" y="64" class="xs" style="fill:#656c76" text-anchor="end">Updated Dec 24, 2026</text>
+<text x="816" y="64" class="xs" style="fill:#656c76" text-anchor="end">Updated Dec 25, 2026</text>
 <path d="M0 88H840" stroke="#3d444d"/>
 <g class="in" style="animation-delay:0ms">
-<text x="24" y="130" class="num">5,175</text>
+<text x="24" y="130" class="num">5,176</text>
 <text x="24" y="152" class="s muted">Contributions</text>
 </g>
 <g class="in" style="animation-delay:60ms">
@@ -99,12 +99,12 @@
 <path class="in" style="animation-delay:812ms" d="M136.92 234.38A66 66 0 0 1 143.12 234.01" stroke="#0e4429" stroke-width="12" fill="none"/>
 <text x="144" y="306" text-anchor="middle" style="font-size:36px;font-weight:600">45</text>
 <text x="144" y="328" text-anchor="middle" class="s muted">weeks in a row</text>
-<text x="144" y="404" text-anchor="middle" class="s muted">Feb 15 – Dec 24, 2026</text>
+<text x="144" y="404" text-anchor="middle" class="s muted">Feb 15 – Dec 25, 2026</text>
 <text x="144" y="424" text-anchor="middle" class="s muted">Longest streak <tspan style="fill:#f0f6fc;font-weight:600">45 weeks</tspan></text>
 <path d="M288 176V444" stroke="#3d444d"/>
 <text x="312" y="206" class="h">Last 12 months <tspan class="s muted" style="font-weight:400">· Jan – Dec 2026</tspan></text>
 <rect x="312" y="222" width="10" height="10" rx="2" fill="#4493f8"/>
-<text x="328" y="231" class="s">Pull requests <tspan class="muted">203</tspan></text>
+<text x="328" y="231" class="s">Pull requests <tspan class="muted">204</tspan></text>
 <rect x="480" y="222" width="10" height="10" rx="2" fill="#db6d28"/>
 <text x="496" y="231" class="s">Code reviews <tspan class="muted">655</tspan></text>
 <rect x="648" y="222" width="10" height="10" rx="2" fill="#db61a2"/>
@@ -209,13 +209,13 @@
 <text class="in xs muted" style="animation-delay:1100ms" x="753.0" y="268.8" text-anchor="middle">152</text>
 <text x="753.0" y="424" class="xs muted" text-anchor="middle">Nov</text>
 <g class="grow" style="animation-delay:740ms">
-<clipPath id="col11"><rect x="782.0" y="301.1" width="26.0" height="106.8" rx="4"/></clipPath>
+<clipPath id="col11"><rect x="782.0" y="300.3" width="26.0" height="107.7" rx="4"/></clipPath>
 <g clip-path="url(#col11)">
-<rect x="782.0" y="381.1" width="26.0" height="22.9" fill="#4493f8"/>
-<rect x="782.0" y="309.7" width="26.0" height="69.4" fill="#db6d28"/>
-<rect x="782.0" y="301.2" width="26.0" height="6.5" fill="#db61a2"/>
+<rect x="782.0" y="380.2" width="26.0" height="23.8" fill="#4493f8"/>
+<rect x="782.0" y="308.8" width="26.0" height="69.4" fill="#db6d28"/>
+<rect x="782.0" y="300.3" width="26.0" height="6.5" fill="#db61a2"/>
 </g></g>
-<text class="in xs muted" style="animation-delay:1140ms" x="795.0" y="295.1" text-anchor="middle">121</text>
+<text class="in xs muted" style="animation-delay:1140ms" x="795.0" y="294.3" text-anchor="middle">122</text>
 <text x="795.0" y="424" class="xs muted" text-anchor="middle">Dec</text>
 <path d="M0 444H840" stroke="#3d444d"/>
 <text x="24" y="474" class="h">Languages</text>
@@ -224,7 +224,7 @@
 <g clip-path="url(#lang)"><rect x="24" y="488" width="372" height="8" fill="#151b23"/>
 <rect x="24.0" y="488" width="323.2" height="8" fill="#3178c6"/>
 <rect x="348.2" y="488" width="31.4" height="8" fill="#f1e05a"/>
-<rect x="380.5" y="488" width="6.2" height="8" fill="#e34c26"/>
+<rect x="380.6" y="488" width="6.2" height="8" fill="#e34c26"/>
 <rect x="387.7" y="488" width="4.4" height="8" fill="#f34b7d"/>
 <rect x="393.1" y="488" width="0.4" height="8" fill="#89e051"/>
 <rect x="394.5" y="488" width="0.5" height="8" fill="#656c76"/>
@@ -247,7 +247,7 @@
 <g class="in" style="animation-delay:600ms">
 <circle cx="448" cy="500" r="4" fill="#3178c6"/>
 <text x="458" y="504" class="s">wazuh/wazuh-dashboard-plugins</text>
-<text x="816" y="504" class="s muted" text-anchor="end">2,781</text>
+<text x="816" y="504" class="s muted" text-anchor="end">2,782</text>
 </g>
 <g class="in" style="animation-delay:660ms">
 <circle cx="448" cy="522" r="4" fill="#3178c6"/>

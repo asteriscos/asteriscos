@@ -17,7 +17,7 @@
 <text x="24" y="42" style="font-size:20px;font-weight:600">Federico Rodriguez</text>
 <text x="24" y="64" class="s muted">@asteriscos · @wazuh · Barcelona</text>
 <text x="816" y="42" class="s muted" text-anchor="end">On GitHub since Oct 2014 · 12 years</text>
-<text x="816" y="64" class="xs" style="fill:#818b98" text-anchor="end">Updated Dec 31, 2026</text>
+<text x="816" y="64" class="xs" style="fill:#818b98" text-anchor="end">Updated Jan 1, 2027</text>
 <path d="M0 88H840" stroke="#d1d9e0"/>
 <g class="in" style="animation-delay:0ms">
 <text x="24" y="130" class="num">5,199</text>
@@ -99,124 +99,121 @@
 <path class="in" style="animation-delay:812ms" d="M136.92 234.38A66 66 0 0 1 143.12 234.01" stroke="#40c463" stroke-width="12" fill="none"/>
 <text x="144" y="306" text-anchor="middle" style="font-size:36px;font-weight:600">46</text>
 <text x="144" y="328" text-anchor="middle" class="s muted">weeks in a row</text>
-<text x="144" y="404" text-anchor="middle" class="s muted">Feb 15 – Dec 31, 2026</text>
+<text x="144" y="404" text-anchor="middle" class="s muted">Feb 15, 2026 – Jan 1, 2027</text>
 <text x="144" y="424" text-anchor="middle" class="s muted">Longest streak <tspan style="fill:#1f2328;font-weight:600">46 weeks</tspan></text>
 <path d="M288 176V444" stroke="#d1d9e0"/>
-<text x="312" y="206" class="h">Last 12 months <tspan class="s muted" style="font-weight:400">· Jan – Dec 2026</tspan></text>
+<text x="312" y="206" class="h">Last 12 months <tspan class="s muted" style="font-weight:400">· Feb 2026 – Jan 2027</tspan></text>
 <rect x="312" y="222" width="10" height="10" rx="2" fill="#0969da"/>
-<text x="328" y="231" class="s">Pull requests <tspan class="muted">206</tspan></text>
+<text x="328" y="231" class="s">Pull requests <tspan class="muted">204</tspan></text>
 <rect x="480" y="222" width="10" height="10" rx="2" fill="#e16f24"/>
-<text x="496" y="231" class="s">Code reviews <tspan class="muted">657</tspan></text>
+<text x="496" y="231" class="s">Code reviews <tspan class="muted">633</tspan></text>
 <rect x="648" y="222" width="10" height="10" rx="2" fill="#bf3989"/>
-<text x="664" y="231" class="s">Issues opened <tspan class="muted">453</tspan></text>
+<text x="664" y="231" class="s">Issues opened <tspan class="muted">430</tspan></text>
 <path d="M312 404.5H816" stroke="#d1d9e0"/>
 <g class="grow" style="animation-delay:300ms">
-<clipPath id="col0"><rect x="320.0" y="362.4" width="26.0" height="45.7" rx="4"/></clipPath>
+<clipPath id="col0"><rect x="320.0" y="371.7" width="26.0" height="36.3" rx="4"/></clipPath>
 <g clip-path="url(#col0)">
-<rect x="320.0" y="402.3" width="26.0" height="1.7" fill="#0969da"/>
-<rect x="320.0" y="381.9" width="26.0" height="18.4" fill="#e16f24"/>
-<rect x="320.0" y="362.4" width="26.0" height="17.6" fill="#bf3989"/>
+<rect x="320.0" y="398.9" width="26.0" height="5.1" fill="#0969da"/>
+<rect x="320.0" y="391.3" width="26.0" height="5.6" fill="#e16f24"/>
+<rect x="320.0" y="371.7" width="26.0" height="17.5" fill="#bf3989"/>
 </g></g>
-<text class="in xs muted" style="animation-delay:700ms" x="333.0" y="356.4" text-anchor="middle">49</text>
-<text x="333.0" y="424" class="xs muted" text-anchor="middle">Jan</text>
+<text class="in xs muted" style="animation-delay:700ms" x="333.0" y="365.7" text-anchor="middle">38</text>
+<text x="333.0" y="424" class="xs muted" text-anchor="middle">Feb</text>
 <g class="grow" style="animation-delay:340ms">
-<clipPath id="col1"><rect x="362.0" y="371.7" width="26.0" height="36.3" rx="4"/></clipPath>
+<clipPath id="col1"><rect x="362.0" y="300.3" width="26.0" height="107.7" rx="4"/></clipPath>
 <g clip-path="url(#col1)">
-<rect x="362.0" y="398.9" width="26.0" height="5.1" fill="#0969da"/>
-<rect x="362.0" y="391.3" width="26.0" height="5.6" fill="#e16f24"/>
-<rect x="362.0" y="371.7" width="26.0" height="17.5" fill="#bf3989"/>
+<rect x="362.0" y="395.5" width="26.0" height="8.5" fill="#0969da"/>
+<rect x="362.0" y="346.2" width="26.0" height="47.3" fill="#e16f24"/>
+<rect x="362.0" y="300.3" width="26.0" height="43.9" fill="#bf3989"/>
 </g></g>
-<text class="in xs muted" style="animation-delay:740ms" x="375.0" y="365.7" text-anchor="middle">38</text>
-<text x="375.0" y="424" class="xs muted" text-anchor="middle">Feb</text>
+<text class="in xs muted" style="animation-delay:740ms" x="375.0" y="294.3" text-anchor="middle">122</text>
+<text x="375.0" y="424" class="xs muted" text-anchor="middle">Mar</text>
 <g class="grow" style="animation-delay:380ms">
-<clipPath id="col2"><rect x="404.0" y="300.3" width="26.0" height="107.7" rx="4"/></clipPath>
+<clipPath id="col2"><rect x="404.0" y="294.4" width="26.0" height="113.7" rx="4"/></clipPath>
 <g clip-path="url(#col2)">
-<rect x="404.0" y="395.5" width="26.0" height="8.5" fill="#0969da"/>
-<rect x="404.0" y="346.2" width="26.0" height="47.3" fill="#e16f24"/>
-<rect x="404.0" y="300.3" width="26.0" height="43.9" fill="#bf3989"/>
+<rect x="404.0" y="389.6" width="26.0" height="14.5" fill="#0969da"/>
+<rect x="404.0" y="349.6" width="26.0" height="38.0" fill="#e16f24"/>
+<rect x="404.0" y="294.4" width="26.0" height="53.3" fill="#bf3989"/>
 </g></g>
-<text class="in xs muted" style="animation-delay:780ms" x="417.0" y="294.3" text-anchor="middle">122</text>
-<text x="417.0" y="424" class="xs muted" text-anchor="middle">Mar</text>
+<text class="in xs muted" style="animation-delay:780ms" x="417.0" y="288.4" text-anchor="middle">129</text>
+<text x="417.0" y="424" class="xs muted" text-anchor="middle">Apr</text>
 <g class="grow" style="animation-delay:420ms">
-<clipPath id="col3"><rect x="446.0" y="294.4" width="26.0" height="113.7" rx="4"/></clipPath>
+<clipPath id="col3"><rect x="446.0" y="323.3" width="26.0" height="84.8" rx="4"/></clipPath>
 <g clip-path="url(#col3)">
-<rect x="446.0" y="389.6" width="26.0" height="14.5" fill="#0969da"/>
-<rect x="446.0" y="349.6" width="26.0" height="38.0" fill="#e16f24"/>
-<rect x="446.0" y="294.4" width="26.0" height="53.3" fill="#bf3989"/>
+<rect x="446.0" y="400.6" width="26.0" height="3.4" fill="#0969da"/>
+<rect x="446.0" y="366.6" width="26.0" height="32.0" fill="#e16f24"/>
+<rect x="446.0" y="323.3" width="26.0" height="41.4" fill="#bf3989"/>
 </g></g>
-<text class="in xs muted" style="animation-delay:820ms" x="459.0" y="288.4" text-anchor="middle">129</text>
-<text x="459.0" y="424" class="xs muted" text-anchor="middle">Apr</text>
+<text class="in xs muted" style="animation-delay:820ms" x="459.0" y="317.3" text-anchor="middle">95</text>
+<text x="459.0" y="424" class="xs muted" text-anchor="middle">May</text>
 <g class="grow" style="animation-delay:460ms">
-<clipPath id="col4"><rect x="488.0" y="323.3" width="26.0" height="84.8" rx="4"/></clipPath>
+<clipPath id="col4"><rect x="488.0" y="298.6" width="26.0" height="109.4" rx="4"/></clipPath>
 <g clip-path="url(#col4)">
-<rect x="488.0" y="400.6" width="26.0" height="3.4" fill="#0969da"/>
-<rect x="488.0" y="366.6" width="26.0" height="32.0" fill="#e16f24"/>
-<rect x="488.0" y="323.3" width="26.0" height="41.4" fill="#bf3989"/>
+<rect x="488.0" y="346.2" width="26.0" height="57.8" fill="#e16f24"/>
+<rect x="488.0" y="298.6" width="26.0" height="45.6" fill="#bf3989"/>
 </g></g>
-<text class="in xs muted" style="animation-delay:860ms" x="501.0" y="317.3" text-anchor="middle">95</text>
-<text x="501.0" y="424" class="xs muted" text-anchor="middle">May</text>
+<text class="in xs muted" style="animation-delay:860ms" x="501.0" y="292.6" text-anchor="middle">124</text>
+<text x="501.0" y="424" class="xs muted" text-anchor="middle">Jun</text>
 <g class="grow" style="animation-delay:500ms">
-<clipPath id="col5"><rect x="530.0" y="298.6" width="26.0" height="109.4" rx="4"/></clipPath>
+<clipPath id="col5"><rect x="530.0" y="324.1" width="26.0" height="83.9" rx="4"/></clipPath>
 <g clip-path="url(#col5)">
-<rect x="530.0" y="346.2" width="26.0" height="57.8" fill="#e16f24"/>
-<rect x="530.0" y="298.6" width="26.0" height="45.6" fill="#bf3989"/>
+<rect x="530.0" y="398.9" width="26.0" height="5.1" fill="#0969da"/>
+<rect x="530.0" y="347.9" width="26.0" height="49.0" fill="#e16f24"/>
+<rect x="530.0" y="324.1" width="26.0" height="21.8" fill="#bf3989"/>
 </g></g>
-<text class="in xs muted" style="animation-delay:900ms" x="543.0" y="292.6" text-anchor="middle">124</text>
-<text x="543.0" y="424" class="xs muted" text-anchor="middle">Jun</text>
+<text class="in xs muted" style="animation-delay:900ms" x="543.0" y="318.1" text-anchor="middle">94</text>
+<text x="543.0" y="424" class="xs muted" text-anchor="middle">Jul</text>
 <g class="grow" style="animation-delay:540ms">
-<clipPath id="col6"><rect x="572.0" y="324.1" width="26.0" height="83.9" rx="4"/></clipPath>
+<clipPath id="col6"><rect x="572.0" y="268.0" width="26.0" height="140.0" rx="4"/></clipPath>
 <g clip-path="url(#col6)">
-<rect x="572.0" y="398.9" width="26.0" height="5.1" fill="#0969da"/>
-<rect x="572.0" y="347.9" width="26.0" height="49.0" fill="#e16f24"/>
-<rect x="572.0" y="324.1" width="26.0" height="21.8" fill="#bf3989"/>
+<rect x="572.0" y="384.4" width="26.0" height="19.5" fill="#0969da"/>
+<rect x="572.0" y="305.4" width="26.0" height="77.1" fill="#e16f24"/>
+<rect x="572.0" y="268.0" width="26.0" height="35.4" fill="#bf3989"/>
 </g></g>
-<text class="in xs muted" style="animation-delay:940ms" x="585.0" y="318.1" text-anchor="middle">94</text>
-<text x="585.0" y="424" class="xs muted" text-anchor="middle">Jul</text>
+<text class="in xs muted" style="animation-delay:940ms" x="585.0" y="262.0" text-anchor="middle">160</text>
+<text x="585.0" y="424" class="xs muted" text-anchor="middle">Aug</text>
 <g class="grow" style="animation-delay:580ms">
-<clipPath id="col7"><rect x="614.0" y="268.0" width="26.0" height="140.0" rx="4"/></clipPath>
+<clipPath id="col7"><rect x="614.0" y="319.0" width="26.0" height="89.0" rx="4"/></clipPath>
 <g clip-path="url(#col7)">
-<rect x="614.0" y="384.4" width="26.0" height="19.5" fill="#0969da"/>
-<rect x="614.0" y="305.4" width="26.0" height="77.1" fill="#e16f24"/>
-<rect x="614.0" y="268.0" width="26.0" height="35.4" fill="#bf3989"/>
+<rect x="614.0" y="387.0" width="26.0" height="17.0" fill="#0969da"/>
+<rect x="614.0" y="341.1" width="26.0" height="43.9" fill="#e16f24"/>
+<rect x="614.0" y="319.0" width="26.0" height="20.1" fill="#bf3989"/>
 </g></g>
-<text class="in xs muted" style="animation-delay:980ms" x="627.0" y="262.0" text-anchor="middle">160</text>
-<text x="627.0" y="424" class="xs muted" text-anchor="middle">Aug</text>
+<text class="in xs muted" style="animation-delay:980ms" x="627.0" y="313.0" text-anchor="middle">100</text>
+<text x="627.0" y="424" class="xs muted" text-anchor="middle">Sep</text>
 <g class="grow" style="animation-delay:620ms">
-<clipPath id="col8"><rect x="656.0" y="319.0" width="26.0" height="89.0" rx="4"/></clipPath>
+<clipPath id="col8"><rect x="656.0" y="309.6" width="26.0" height="98.3" rx="4"/></clipPath>
 <g clip-path="url(#col8)">
-<rect x="656.0" y="387.0" width="26.0" height="17.0" fill="#0969da"/>
-<rect x="656.0" y="341.1" width="26.0" height="43.9" fill="#e16f24"/>
-<rect x="656.0" y="319.0" width="26.0" height="20.1" fill="#bf3989"/>
+<rect x="656.0" y="378.5" width="26.0" height="25.5" fill="#0969da"/>
+<rect x="656.0" y="326.6" width="26.0" height="49.9" fill="#e16f24"/>
+<rect x="656.0" y="309.6" width="26.0" height="15.0" fill="#bf3989"/>
 </g></g>
-<text class="in xs muted" style="animation-delay:1020ms" x="669.0" y="313.0" text-anchor="middle">100</text>
-<text x="669.0" y="424" class="xs muted" text-anchor="middle">Sep</text>
+<text class="in xs muted" style="animation-delay:1020ms" x="669.0" y="303.6" text-anchor="middle">111</text>
+<text x="669.0" y="424" class="xs muted" text-anchor="middle">Oct</text>
 <g class="grow" style="animation-delay:660ms">
-<clipPath id="col9"><rect x="698.0" y="309.6" width="26.0" height="98.3" rx="4"/></clipPath>
+<clipPath id="col9"><rect x="698.0" y="274.8" width="26.0" height="133.2" rx="4"/></clipPath>
 <g clip-path="url(#col9)">
-<rect x="698.0" y="378.5" width="26.0" height="25.5" fill="#0969da"/>
-<rect x="698.0" y="326.6" width="26.0" height="49.9" fill="#e16f24"/>
-<rect x="698.0" y="309.6" width="26.0" height="15.0" fill="#bf3989"/>
+<rect x="698.0" y="354.7" width="26.0" height="49.3" fill="#0969da"/>
+<rect x="698.0" y="306.3" width="26.0" height="46.4" fill="#e16f24"/>
+<rect x="698.0" y="274.8" width="26.0" height="29.4" fill="#bf3989"/>
 </g></g>
-<text class="in xs muted" style="animation-delay:1060ms" x="711.0" y="303.6" text-anchor="middle">111</text>
-<text x="711.0" y="424" class="xs muted" text-anchor="middle">Oct</text>
+<text class="in xs muted" style="animation-delay:1060ms" x="711.0" y="268.8" text-anchor="middle">152</text>
+<text x="711.0" y="424" class="xs muted" text-anchor="middle">Nov</text>
 <g class="grow" style="animation-delay:700ms">
-<clipPath id="col10"><rect x="740.0" y="274.8" width="26.0" height="133.2" rx="4"/></clipPath>
+<clipPath id="col10"><rect x="740.0" y="283.3" width="26.0" height="124.7" rx="4"/></clipPath>
 <g clip-path="url(#col10)">
-<rect x="740.0" y="354.7" width="26.0" height="49.3" fill="#0969da"/>
-<rect x="740.0" y="306.3" width="26.0" height="46.4" fill="#e16f24"/>
-<rect x="740.0" y="274.8" width="26.0" height="29.4" fill="#bf3989"/>
+<rect x="740.0" y="378.5" width="26.0" height="25.5" fill="#0969da"/>
+<rect x="740.0" y="305.4" width="26.0" height="71.1" fill="#e16f24"/>
+<rect x="740.0" y="283.3" width="26.0" height="20.1" fill="#bf3989"/>
 </g></g>
-<text class="in xs muted" style="animation-delay:1100ms" x="753.0" y="268.8" text-anchor="middle">152</text>
-<text x="753.0" y="424" class="xs muted" text-anchor="middle">Nov</text>
+<text class="in xs muted" style="animation-delay:1100ms" x="753.0" y="277.3" text-anchor="middle">142</text>
+<text x="753.0" y="424" class="xs muted" text-anchor="middle">Dec</text>
 <g class="grow" style="animation-delay:740ms">
-<clipPath id="col11"><rect x="782.0" y="283.3" width="26.0" height="124.7" rx="4"/></clipPath>
+<clipPath id="col11"><rect x="782.0" y="404.0" width="26.0" height="4.0" rx="4"/></clipPath>
 <g clip-path="url(#col11)">
-<rect x="782.0" y="378.5" width="26.0" height="25.5" fill="#0969da"/>
-<rect x="782.0" y="305.4" width="26.0" height="71.1" fill="#e16f24"/>
-<rect x="782.0" y="283.3" width="26.0" height="20.1" fill="#bf3989"/>
 </g></g>
-<text class="in xs muted" style="animation-delay:1140ms" x="795.0" y="277.3" text-anchor="middle">142</text>
-<text x="795.0" y="424" class="xs muted" text-anchor="middle">Dec</text>
+<text class="in xs muted" style="animation-delay:1140ms" x="795.0" y="398.0" text-anchor="middle">0</text>
+<text x="795.0" y="424" class="xs muted" text-anchor="middle">Jan</text>
 <path d="M0 444H840" stroke="#d1d9e0"/>
 <text x="24" y="474" class="h">Languages</text>
 <g class="in" style="animation-delay:500ms">
